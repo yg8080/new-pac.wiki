@@ -1,4 +1,3 @@
-Welcome to the new-pac wiki!
 网站1：https://youtube4kdownloader.com/（视频质量最高设置为4k）
 
 网站2：https://yt5s.biz/zh-cn（视频质量最高设置为2K）
